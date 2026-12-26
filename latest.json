@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "minimum_version": "0.14.0",
-  "published_at": "2026-12-27T03:48:21+08:00",
-  "notes": "### 新增\n\n- 首次启动激活流程：启动动画结束后检查本机许可证，未激活时只显示激活窗口，验证成功后才创建并显示主界面。\n- 设备绑定永久授权：每个激活码使用 Ed25519 签名绑定一个设备码，激活成功后永久有效，后续启动和日常使用均可离线完成。\n- 激活窗口显示可复制的本机设备码、激活码粘贴区、签名与设备校验结果，以及清晰的格式错误、错误设备和保存失败提示。\n- 本机许可证使用 Windows DPAPI 加密保存到 `%LOCALAPPDATA%\\SerialAssistant\\license.dat`，紧凑更新只替换程序目录，不会清除授权。\n- 维护者离线签发工具 `scripts/license_admin.py`，支持生成签名密钥、查看公钥、按设备码签发激活码及验证签名。\n\n### 安全\n\n- 客户端只包含 Ed25519 公钥；签名私钥不进入源码、构建产物、更新清单或公开仓库。\n- 激活码包含许可证编号、绑定设备摘要与签发时间，使用标准密码库验证，不依赖固定激活码列表、可逆编码或客户端内置共享密钥。",
+  "published_at": "2026-12-27T04:23:43+08:00",
+  "notes": "### 移除\n\n- 移除首次启动激活窗口、设备码、激活码输入与验证、许可证加密存储以及维护者签发工具，恢复为 v0.14.3 的直接启动和完整离线使用体验。\n- 移除 Ed25519 签名库、相关依赖项、第三方许可文件和发布资源；安装后无需联网激活，也没有任何功能限制。\n- 撤回 v0.15.0 的激活功能及对应在线服务端实验代码，公开更新源恢复提供无激活限制的版本。",
   "asset": {
     "platform": "windows-x64",
-    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.15.0/SerialAssistant-v0.15.0-Windows-x64.zip",
-    "size": 55093175,
-    "sha256": "7631b5778d4b231afc0d4866aa9a6d1d6c202b42fd18a85c83de5067bc4d1579"
+    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.15.1/SerialAssistant-v0.15.1-Windows-x64.zip",
+    "size": 51083714,
+    "sha256": "b915485c35b3d79e3910660677f8653d9045af6e46443f8d6e05f741f86c1a4e"
   },
   "mandatory": false
 }
