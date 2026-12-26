@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.14.3",
+  "version": "0.15.0",
   "minimum_version": "0.14.0",
-  "published_at": "2026-12-27T03:18:40+08:00",
-  "notes": "### 修复\n\n- 统一“帮助与关于”窗口底部“检查更新”与“关闭”按钮的尺寸、圆角和对齐方式，同时保留浅蓝次要按钮与蓝色主要按钮的视觉区分。",
+  "published_at": "2026-12-27T03:48:21+08:00",
+  "notes": "### 新增\n\n- 首次启动激活流程：启动动画结束后检查本机许可证，未激活时只显示激活窗口，验证成功后才创建并显示主界面。\n- 设备绑定永久授权：每个激活码使用 Ed25519 签名绑定一个设备码，激活成功后永久有效，后续启动和日常使用均可离线完成。\n- 激活窗口显示可复制的本机设备码、激活码粘贴区、签名与设备校验结果，以及清晰的格式错误、错误设备和保存失败提示。\n- 本机许可证使用 Windows DPAPI 加密保存到 `%LOCALAPPDATA%\\SerialAssistant\\license.dat`，紧凑更新只替换程序目录，不会清除授权。\n- 维护者离线签发工具 `scripts/license_admin.py`，支持生成签名密钥、查看公钥、按设备码签发激活码及验证签名。\n\n### 安全\n\n- 客户端只包含 Ed25519 公钥；签名私钥不进入源码、构建产物、更新清单或公开仓库。\n- 激活码包含许可证编号、绑定设备摘要与签发时间，使用标准密码库验证，不依赖固定激活码列表、可逆编码或客户端内置共享密钥。",
   "asset": {
     "platform": "windows-x64",
-    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.3/SerialAssistant-v0.14.3-Windows-x64.zip",
-    "size": 51084049,
-    "sha256": "48ab8ac25668cbb1ed1867358d30744bbe45d23254063774400e66c129d1b2b4"
+    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.15.0/SerialAssistant-v0.15.0-Windows-x64.zip",
+    "size": 55093175,
+    "sha256": "7631b5778d4b231afc0d4866aa9a6d1d6c202b42fd18a85c83de5067bc4d1579"
   },
   "mandatory": false
 }
