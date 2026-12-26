@@ -3,8 +3,8 @@
   "channel": "stable",
   "version": "0.14.1",
   "minimum_version": "0.14.0",
-  "published_at": "2026-12-27T01:46:37+08:00",
-  "notes": "### Changed\n\n- Refreshed dropdown controls across the connection, receive, send, and profile\n  dialogs with a consistent vector chevron and a dedicated rounded arrow area.\n- Added clear hover, open, and disabled dropdown states while keeping the baud\n  rate field editable.\n- Portable builds now include the vector UI assets used by the theme.",
+  "published_at": "2026-12-27T02:48:48+08:00",
+  "notes": "### 变更\n\n- 重新设计连接、接收、发送及设备方案对话框中的下拉框，统一使用清晰的矢量箭头，并为箭头提供独立的圆角点击区域。\n- 为下拉框增加明确的悬停、展开和禁用状态，同时保留在波特率输入框中直接输入自定义数值的功能。\n- 便携版构建现已包含界面主题使用的矢量图标资源。",
   "asset": {
     "platform": "windows-x64",
     "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.1/SerialAssistant-v0.14.1-Windows-x64.zip",
