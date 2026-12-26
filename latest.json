@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "0.14.0",
+  "minimum_version": "0.14.0",
+  "published_at": "2026-12-27T01:32:03+08:00",
+  "notes": "### Added\n\n- In-app update check from the public releases-only repository.\n- Background HTTPS manifest fetch, semantic version comparison, update notes,\n  download progress, and cancellation.\n- Exact size and SHA-256 verification before installing an update.\n- Safe staged ZIP extraction with traversal, symlink, member-count and size\n  limits.\n- Standalone one-file update helper that waits for exit, backs up the previous\n  version, swaps in the staged version, verifies launch, and rolls back on\n  failure.\n- Release tooling and Windows CI now bundle SerialAssistantUpdater.exe.",
+  "asset": {
+    "platform": "windows-x64",
+    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.0/SerialAssistant-v0.14.0-Windows-x64.zip",
+    "size": 51079505,
+    "sha256": "d4cefabfd3124ddf66a4ec1522ecedb030d371ca106eb6f2c7c335cd290fb93f"
+  },
+  "mandatory": false
+}
