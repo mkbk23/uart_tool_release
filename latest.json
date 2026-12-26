@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "minimum_version": "0.14.0",
-  "published_at": "2026-12-27T01:33:08+08:00",
-  "notes": "### Added\n\n- In-app update check from the public releases-only repository.\n- Background HTTPS manifest fetch, semantic version comparison, update notes,\n  download progress, and cancellation.\n- Exact size and SHA-256 verification before installing an update.\n- Safe staged ZIP extraction with traversal, symlink, member-count and size\n  limits.\n- Standalone one-file update helper that waits for exit, backs up the previous\n  version, swaps in the staged version, verifies launch, and rolls back on\n  failure.\n- Release tooling and Windows CI now bundle SerialAssistantUpdater.exe.",
+  "published_at": "2026-12-27T01:46:37+08:00",
+  "notes": "### Changed\n\n- Refreshed dropdown controls across the connection, receive, send, and profile\n  dialogs with a consistent vector chevron and a dedicated rounded arrow area.\n- Added clear hover, open, and disabled dropdown states while keeping the baud\n  rate field editable.\n- Portable builds now include the vector UI assets used by the theme.",
   "asset": {
     "platform": "windows-x64",
-    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.0/SerialAssistant-v0.14.0-Windows-x64.zip",
-    "size": 51079505,
-    "sha256": "d4cefabfd3124ddf66a4ec1522ecedb030d371ca106eb6f2c7c335cd290fb93f"
+    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.1/SerialAssistant-v0.14.1-Windows-x64.zip",
+    "size": 51082409,
+    "sha256": "7d8b201d3a621ea57eaf9fc7a56f43a976507be17b4454280fc453c9e556f6b8"
   },
   "mandatory": false
 }
