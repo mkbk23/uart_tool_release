@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "minimum_version": "0.14.0",
-  "published_at": "2026-12-27T03:11:20+08:00",
-  "notes": "### 变更\n\n- 重新设计周期发送、文件发送及日志清理中的数字输入框，使用与下拉框一致的矢量上下箭头，并为上下调节按钮提供独立的圆角点击区域。\n- 为数字调节按钮增加明确的悬停、按下和禁用状态，同时保留直接输入数值的功能。\n- 内置日志清理窗口中的数字输入框同步采用新的视觉样式。",
+  "published_at": "2026-12-27T03:18:40+08:00",
+  "notes": "### 修复\n\n- 统一“帮助与关于”窗口底部“检查更新”与“关闭”按钮的尺寸、圆角和对齐方式，同时保留浅蓝次要按钮与蓝色主要按钮的视觉区分。",
   "asset": {
     "platform": "windows-x64",
-    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.2/SerialAssistant-v0.14.2-Windows-x64.zip",
-    "size": 51083802,
-    "sha256": "4b9bf09f7e3353363ebe6b80e5e753a43b5036af1fe375d12e72e0cb86a179df"
+    "url": "https://github.com/mkbk23/uart_tool_release/releases/download/v0.14.3/SerialAssistant-v0.14.3-Windows-x64.zip",
+    "size": 51084049,
+    "sha256": "48ab8ac25668cbb1ed1867358d30744bbe45d23254063774400e66c129d1b2b4"
   },
   "mandatory": false
 }
